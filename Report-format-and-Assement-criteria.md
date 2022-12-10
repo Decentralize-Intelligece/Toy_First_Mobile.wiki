@@ -55,27 +55,4 @@ Diagrams should be evaluated according to the following criteria.
 
 <img src="https://user-images.githubusercontent.com/73535785/206824325-02550bc6-53fc-423c-954a-f6a9102c5aab.png">
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<body lang=EN-US style='tab-interval:36.0pt;word-wrap:break-word'>
-<!--StartFragment-->
-
-
-
-Poor   Poor use of   Design Methodology        Poor   diagrams, notations and relationships | 0-4 |  
--- | -- | --
-Pass   Proper use   of Design Methodology        Use case   Diagram    ·           Identification of correct use cases   ·           Identification of correct Actors and associations       Class   Diagram    ·           Identification of associated methods, with correct   signatures and attributes in each class   ·           Correct identification of relationships | 4-6 |  
-Good   Average Design        Clear identification of private,        public access modifiers & it is visible in the class diagram      ·           Accurate   use of <<include> <<extend>> stereo types in use case   diagram   ·           Correct   use of UML notations with minor mistakes   Evaluation   ·           Student has given basic description about the   design and given a reasonable justification   ·           Effective judgments have been made about the   content and levels of information to be included | 6-7 |  
-Excellent   Excellent Design        Highly detailed diagram    Backed by relevant assumptions    Multiplicity,        navigability aggregation & compositions visible in class diagrams    Excellent use of UML notation          Evaluation       Good        justification of the design     Judge        validity of results      ·           Use critical reflection to evaluate the work and   justify with valid explanations   Fluency (Of design)       Evidence of critical analysis on different perspectives covering        how, use case & class diagrams support in designing. | 7-10 |  
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
-
-
+![image](https://user-images.githubusercontent.com/73535785/206824692-8decdd43-10a0-4f50-87cc-ae504638c5b4.png)
