@@ -4,6 +4,23 @@
 # Project description document
 ***
 ## Tasks
+### Admin user 
+* login
+* create new categories
+* create new toys
+* manage categories (create category, retirve category, update category, delete category) => do crud operation
+* manage toys (create toy, retriev toy, update toy, delete toy) => do crud operation
+* view orders
+* process orders
+
+### Member users 
+* create user accounts
+* login
+* view toys based on categories
+* order toys and view orders
+
+***
+
 ### Back end functionalities
 <img src="https://user-images.githubusercontent.com/73535785/206822859-4f4b8b02-5525-4d70-a31d-315c40614aa3.jpg" alter="Back end functionalities" title="Back end functionalities" width="480" height="480">
 
