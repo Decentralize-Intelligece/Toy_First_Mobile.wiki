@@ -29,8 +29,6 @@ _**e)	Include test plan, test data and proper application of the test plan.  Tes
 _**f)	Create user and technical documentation for the developed solution. (LO 4) (10 Marks)**_
 
 
-![WhatsApp Image 2022-12-08 at 21 20 22](https://user-images.githubusercontent.com/73535785/206822859-4f4b8b02-5525-4d70-a31d-315c40614aa3.jpg)
-
-![WhatsApp Image 2022-12-08 at 21 20 31](https://user-images.githubusercontent.com/73535785/206822912-f2326937-9ead-4e43-a399-dae3510bc9b1.jpg)
-
 <img src="https://user-images.githubusercontent.com/73535785/206822859-4f4b8b02-5525-4d70-a31d-315c40614aa3.jpg" alter="Back end functionalities" title="Back end functionalities" width="480" height="480">
+
+<img src="https://user-images.githubusercontent.com/73535785/206822912-f2326937-9ead-4e43-a399-dae3510bc9b1.jpg" alter="If needed" width="480" height="200">
