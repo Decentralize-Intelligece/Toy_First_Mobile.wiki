@@ -3,6 +3,15 @@
 
 # Project description document
 ***
+## Tasks
+### Back end functionalities
+<img src="https://user-images.githubusercontent.com/73535785/206822859-4f4b8b02-5525-4d70-a31d-315c40614aa3.jpg" alter="Back end functionalities" title="Back end functionalities" width="480" height="480">
+
+### Add if needed
+<img src="https://user-images.githubusercontent.com/73535785/206822912-f2326937-9ead-4e43-a399-dae3510bc9b1.jpg" alter="If needed" width="480" height="200">
+
+***
+
 ## Learving outcomes covred
 
 1.	To Understand mobile operating systems, development tools and technologies for the mobile application development
@@ -28,7 +37,3 @@ _**e)	Include test plan, test data and proper application of the test plan.  Tes
 
 _**f)	Create user and technical documentation for the developed solution. (LO 4) (10 Marks)**_
 
-
-<img src="https://user-images.githubusercontent.com/73535785/206822859-4f4b8b02-5525-4d70-a31d-315c40614aa3.jpg" alter="Back end functionalities" title="Back end functionalities" width="480" height="480">
-
-<img src="https://user-images.githubusercontent.com/73535785/206822912-f2326937-9ead-4e43-a399-dae3510bc9b1.jpg" alter="If needed" width="480" height="200">
