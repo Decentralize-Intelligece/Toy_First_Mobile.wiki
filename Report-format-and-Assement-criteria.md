@@ -15,6 +15,7 @@ Any assessments submitted after the deadline will not be marked and will be reco
 Report must be submitted to the as a MS word file to the Turnitin. 
 SMIS submission: Must submit a .zip file throw the SMIS. Zip file must contain Turnitin report with project files (contain all the project elements)
 Your .zip should be titled with your Student ID Number, module code and assessment id, e.g. st12345678_ CSE5011WRIT1.zip
+![image](https://user-images.githubusercontent.com/73535785/206824733-60230ffd-d52a-4fe7-af66-95339ce9792d.png)
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -56,3 +57,15 @@ Diagrams should be evaluated according to the following criteria.
 <img src="https://user-images.githubusercontent.com/73535785/206824325-02550bc6-53fc-423c-954a-f6a9102c5aab.png">
 
 ![image](https://user-images.githubusercontent.com/73535785/206824692-8decdd43-10a0-4f50-87cc-ae504638c5b4.png)
+
+![image](https://user-images.githubusercontent.com/73535785/206824753-c710ac2f-5d05-4144-a824-3875e8d7ec6d.png)
+
+![image](https://user-images.githubusercontent.com/73535785/206824774-99edeb47-0ab3-4521-a45a-6468991fdfb7.png)
+
+![image](https://user-images.githubusercontent.com/73535785/206824798-cd9abafe-5620-4a34-b52a-2aec9063a289.png)
+
+![image](https://user-images.githubusercontent.com/73535785/206824815-c77accd3-b780-4770-843a-dd59708fa482.png)
+
+
+
+
